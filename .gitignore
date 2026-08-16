@@ -1,0 +1,78 @@
+# ===========================
+# Root .gitignore
+# ===========================
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# ===========================
+# Frontend
+# ===========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# ===========================
+# Backend
+# ===========================
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/htmlcov/
+backend/.coverage
+backend/dist/
+backend/build/
+backend/*.egg-info/
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# ===========================
+# Docker
+# ===========================
+*.override.yml
+
+# ===========================
+# Misc
+# ===========================
+*.tmp
+*.bak
+.cache/
+backend/test.db
+backend/*.db
+frontend/dist/
+backend/*.db
+backend/test*.db
